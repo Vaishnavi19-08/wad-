@@ -1,0 +1,2 @@
+# wad-
+Regular parcticals solving
